@@ -1,1 +1,1 @@
-# agent-AI-engineering-foundations
+# agentic-AI-engineering-foundations
